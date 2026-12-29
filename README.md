@@ -1,3 +1,5 @@
+<img src="./banner.svg" alt="Backend Developer: Node.js, TypeScript and application security" width="100%">
+
 # Hi, I'm Youssef Ali 👋
 
 Backend developer building REST APIs with Node.js and TypeScript, with a strong interest in web application security.
