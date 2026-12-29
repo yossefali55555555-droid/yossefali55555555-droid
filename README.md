@@ -21,6 +21,5 @@ Source code: [Wasla](https://github.com/yossefali55555555-droid/Wasla) · [Socia
 
 ## Contact
 
-<a href="https://www.linkedin.com/in/yossef-ali-2288a5268"><img src="./btn-linkedin.svg" height="50" alt="LinkedIn"></a>
 <a href="https://protoflio-pi-peach.vercel.app"><img src="./btn-portfolio.svg" height="50" alt="Portfolio"></a>
 <a href="mailto:yossefali55555555@gmail.com"><img src="./btn-email.svg" height="50" alt="Email me"></a>
