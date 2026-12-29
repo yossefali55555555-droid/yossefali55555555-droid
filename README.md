@@ -15,7 +15,7 @@ I build REST APIs, then test them the way an attacker would. My security work co
 
 ## Stack
 
-| | |
+| Area | Tools |
 | --- | --- |
 | **Backend** | Node.js, Express, TypeScript, Socket.IO, GraphQL |
 | **Databases** | MongoDB, Redis, MySQL |
